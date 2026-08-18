@@ -1,0 +1,14 @@
+[
+    {
+        "id": "1",
+        "name": "Flyo",
+        "document": "#documentLink",
+        "folder": "#folderLink",
+        "upload": "#uploadLink",
+        "usedStorage": 815,
+        "usedStorageMetric": "gb",
+        "totalStorage": 1000,
+        "totalStorageMetric": "gb"
+    }
+    
+]
