@@ -45,8 +45,8 @@ Desktop:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [https://github.com/yoranguy/frontendmentor-014-fylodatastorage](https://github.com/yoranguy/frontendmentor-014-fylodatastorage)
+- Live Site URL: [https://yoranguy-frontendmentor-fylodatasto.vercel.app/](https://yoranguy-frontendmentor-fylodatasto.vercel.app/)
 
 ## My process
 
